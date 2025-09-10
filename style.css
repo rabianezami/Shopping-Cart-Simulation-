@@ -1,0 +1,88 @@
+body {
+    padding-top: 70px;
+   
+}
+
+/* کادر کلی */
+.product-controls {
+  display: inline-flex;
+  align-items: center;
+  /* border: 2px solid #ccc; */
+  /* border-radius: 8px; */
+  border: none;
+  padding: 6px 10px;
+  gap: 6px;
+  transition: background 0.3s;
+}
+
+/* حالت فعال: بک‌گراند تغییر کند */
+.product-controls.active {
+  background-color: #e4e0ec;
+  border-radius: 8px;
+  color: white;
+}
+
+/* دکمه‌ها */
+.product-controls button {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 16px;
+  cursor: pointer;
+  background: white;
+  transition: all 0.2s ease;
+}
+
+/* هاور */
+.product-controls button:hover {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+/* آیکون delete کمی کوچکتر */
+.product-controls .btn-delete {
+  font-size: 14px;
+}
+
+/* هنگام کلیک */
+.product-controls button:active {
+  transform: scale(0.9);
+}
+
+/* پیش‌فرض: فقط + نمایش داده شود */
+.product-controls .btn-minus,
+.product-controls .btn-delete,
+.product-controls span {
+  display: none;
+  
+}
+
+/* وقتی فعال شد: - و delete و عدد هم ظاهر شوند */
+.product-controls.active .btn-minus,
+.product-controls.active .btn-delete,
+.product-controls.active span {
+  display: inline-block;
+  
+}
+
+.success-msg {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #4caf50;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  animation: fadeInOut 2s ease;
+  z-index: 9999;
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: translateY(-10px); }
+  10% { opacity: 1; transform: translateY(0); }
+  90% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-10px); }
+}
+
